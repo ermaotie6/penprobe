@@ -1,0 +1,22 @@
+# Generated artifacts and local diagnostics
+.build/
+replay-out/
+captures/
+dist/
+/handoff/STATUS.md
+*.apk
+*.dex
+*.class
+*.log
+# Signing material and credentials
+*.p12
+*.jks
+*.keystore
+*.key
+*.pem
+.env
+.env.*
+# Retired local build helpers; use scripts/build.sh
+/Sign.java
+/build
+/dl

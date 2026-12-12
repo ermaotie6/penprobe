@@ -1,0 +1,9 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="local.pad.penprobe.release" android:versionCode="10000" android:versionName="1.0.0">
+<uses-sdk android:minSdkVersion="30" android:targetSdkVersion="36"/>
+<uses-permission android:name="moe.shizuku.manager.permission.API_V23"/>
+<queries><package android:name="net.huanci.hsjpro"/><package android:name="moe.shizuku.privileged.api"/><intent><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent></queries>
+<application android:label="笔模式" android:allowBackup="false" android:theme="@android:style/Theme.Material.Light.NoActionBar">
+<meta-data android:name="moe.shizuku.client.V3_SUPPORT" android:value="true"/>
+<provider android:name="rikka.shizuku.ShizukuProvider" android:authorities="local.pad.penprobe.release.shizuku" android:multiprocess="false" android:enabled="true" android:exported="true" android:permission="android.permission.INTERACT_ACROSS_USERS_FULL"/>
+<activity android:name="local.pad.penprobe.PenOne" android:exported="true" android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize|layoutDirection"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity><activity android:name="local.pad.penprobe.Main" android:exported="false"/>
+</application></manifest>
